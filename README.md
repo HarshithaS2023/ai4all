@@ -2,6 +2,8 @@
 
 This project clusters 3,128 U.S. counties into a small set of "types" using 16 Social Vulnerability Index (SVI) measures plus an upward mobility measure derived from the Opportunity Atlas. It shows how cluster membership relates to county conditions. Built with K‑Means, hierarchical validation, and a random forest in Python.
 
+https://ai4allcountycluserting.streamlit.app/
+
 ## Problem Statement <!--- do not change this line -->
 
 Many public programs rank counties worst-to-best and allocate resources by that ordering. Rankings answer "who" is struggling but not "what kind" of trouble each place faces. Grouping counties by type could produce more actionable intervention priorities, but clusters depend heavily on which variables are measured. This project asks two linked questions:
